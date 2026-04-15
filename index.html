@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Travella</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navigasi ps-4 pe-4">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Travella</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#destinasi">Destinasi</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#tawaran">Tawaran</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#aktivitas">Aktivitas</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle px-3" href="#" data-bs-toggle="dropdown">Pages</a>
+              <ul class="dropdown-menu border-0 shadow">
+                <li><a class="dropdown-item" href="#diskon">Diskon</a></li>
+                <li><a class="dropdown-item" href="#inspirasi">Inspirasi</a></li>
+              </ul>
+            </li>
+            <li class="nav-item me-lg-3"><a class="nav-link px-3" href="#kontak">Kontak</a></li>
+            <li><a href="#" class="btn btn-sign">Daftar</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<section class="main d-flex align-items-center" id="home">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10 col-md-11">
+        <h2 class="text-light display-2 fw-bold judul reveal" style="opacity: 0;">
+          Jutaan Pengalaman. <br>
+          Dalam Satu Klik.
+        </h2>
+        <p class="text-light fs-5 sub-judul reveal" style="opacity: 0;">Wujudkan Mimpi Anda Dengan Travella! Keliling Dunia Jadi
+        <br> Lebih Praktis!</p>
+
+        <div class="search-bar bg-white d-flex align-items-center mt-4 reveal" style="opacity: 0;">
+          <div class="search-item d-flex align-items-center flex-grow-1 border-end px-4">
+            <i class="bi bi-geo-alt me-3 fs-4 text-secondary"></i>
+            <div>
+              <label class="d-block fw-bold mb-0">Kemana?</label>
+              <input type="text" class="form-control border-0 p-0 shadow-none bg-transparent" placeholder="Cari Tempat atau Aktivitas">
+            </div>
+          </div>
+          <div class="search-item d-flex align-items-center flex-grow-1 px-4">
+            <i class="bi bi-calendar4 me-3 fs-4 text-secondary"></i>
+            <div>
+              <label class="d-block fw-bold mb-0">Kapan?</label>
+              <input type="text" class="form-control border-0 p-0 shadow-none bg-transparent" placeholder="Pilih Tanggal">
+            </div>
+          </div>
+          <div class="pe-2">
+            <button class="btn btn-search d-flex align-items-center justify-content-center">
+              <i class="bi bi-search text-white"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-light" style="padding-top: 75px; padding-bottom: 75px;">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+      
+      <div class="col-6 col-md-3">
+        <div class="feature-item text-center">
+          <div class="icon-wrapper">
+            <i class="bi bi-globe-americas"></i>
+          </div>
+          <h4 class="fw-bold mt-3">Temukan Berbagai Peluang</h4>
+          <p class="text-secondary">Dengan hampir setengah juta atraksi, hotel & lainnya, Anda pasti akan menemukan kebahagiaan.</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="feature-item text-center">
+          <div class="icon-wrapper">
+            <i class="bi bi-ticket-perforated"></i>
+          </div>
+          <h4 class="fw-bold mt-3">Nikmati Penawaran & Keuntungan</h4>
+          <p class="text-secondary">Aktivitas berkualitas. Harga menarik. Plus, dapatkan poin kredit untuk lebih hemat.</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="feature-item text-center">
+          <div class="icon-wrapper">
+            <i class="bi bi-umbrella"></i>
+          </div>
+          <h4 class="fw-bold mt-3">Menjelajah Jadi Lebih <br> Mudah</h4>
+          <p class="text-secondary">Pesan di menit terakhir, bebas antre & dapatkan pembatalan gratis.</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="feature-item text-center">
+          <div class="icon-wrapper">
+            <i class="bi bi-patch-check"></i>
+          </div>
+          <h4 class="fw-bold mt-3">Perjalanan Yang Dapat Dipercaya</h4>
+          <p class="text-secondary">Baca ulasan & dapatkan dukungan pelanggan yang andal setiap langkah.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5" id="destinasi">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h3 class="fw-bold m-0">Liburan Terbaik Untuk Liburan Anda Berikutnya</h3>
+      <div class="d-flex gap-2">
+        <div class="swiper-button-prev-custom custom-nav">
+          <i class="bi bi-chevron-left"></i>
+        </div>
+        <div class="swiper-button-next-custom custom-nav">
+          <i class="bi bi-chevron-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide card-destinasi">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?aut" alt="Bali">
+          <span class="nama-kota">Bali</span>
+        </div>
+        <div class="swiper-slide card-destinasi">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=500&q=80" alt="Paris">
+          <span class="nama-kota">Paris</span>
+        </div>
+        <div class="swiper-slide card-destinasi">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=500&q=80" alt="Tokyo">
+          <span class="nama-kota">Tokyo</span>
+        </div>
+        <div class="swiper-slide card-destinasi">
+          <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=500&q=80" alt="Los Angeles">
+          <span class="nama-kota">Los Angeles</span>
+        </div>
+        <div class="swiper-slide card-destinasi">
+          <img src="https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=500&q=80" alt="Moscow">
+          <span class="nama-kota">Moscow</span>
+        </div>
+        <div class="swiper-slide card-destinasi">
+          <img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=500&q=80" alt="Berlin">
+          <span class="nama-kota">Berlin</span>
+        </div>
+        <div class="swiper-slide card-destinasi">
+          <img src="canberra.jpg" alt="Canberra">
+          <span class="nama-kota">Canberra</span>
+        </div>
+
+        <div class="swiper-slide card-destinasi">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=500&q=80" alt="Bern">
+          <span class="nama-kota">Bern</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="#javascript:void(0)" class="btn btn-outline-primary fw-bold rounded-pill px-4 button-destinasi">Lihat Semua Destinasi</a>
+    </div>
+  </div>
+</section>
+<section class="py-5 bg-light" id="tawaran">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h3 class="fw-bold m-0 text-dark">Penawaran Untuk Menginspirasi Anda</h3>
+    </div>
+
+    <div class="row">
+      <div class="col-lg-6 mb-4">
+        <div class="card card-bali border-0 h-100">
+          <div class="card-content d-flex flex-column h-100 justify-content-end p-4 p-md-5">
+            <h2 class="card-title fw-semibold text-white mb-2">Bali Selatan (Kuta, Canggu, Uluwatu, Jimbaran)</h2>
+            <p class="card-description text-white opacity-90 mb-3">
+              Bepergian tanpa ribet di Bali, kunjungi atraksi populer, atau lakukan aktivitas air.
+            </p>
+            <button class="btn btn-light rounded-pill px-4 fw-bold card-button mt-auto align-self-start">
+              Lihat Semua Akvitas
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 mb-4">
+        <div class="card card-denpasar border-0 h-100">
+          <div class="card-content d-flex flex-column h-100 justify-content-end p-4 p-md-5">
+            <h2 class="card-title fw-semibold text-white mb-2">Di Luar Kota</h2>
+            <p class="card-description text-white opacity-90 mb-3">
+              Temukan keajaiban yang ada di luar kota Denpasar dengan tur menarik ke area sekitarnya.
+            </p>
+            <button class="btn btn-light rounded-pill px-4 fw-bold card-button mt-auto align-self-start">
+              Lihat Semua Aktivitas
+            </button>
+          </div>
+        </div>
+      </div>
+    </div> 
+   </div>
+</section>
+<section class="container py-5" id="aktivitas">
+  <div class="row">
+     <h3 class="fw-bold m-0 text-dark">Aktivitas Populer</h3>
+    <div class="col-md-3 mb-4 py-4">
+      <div class="card h-100 shadow-lg">
+        <img src="pura.jpg" class="card-img-top" style="height: 230px;" alt="Bali">
+        <div class="card-body">
+          <p class="text-muted small">
+            <i class="bi bi-geo-alt"></i>
+            Pura Ulun Danu, Bali
+          </p>
+          <h5 class="card-title fw-bold">Bali, Indonesia</h5>
+          <p class="text-muted">
+            <i class="bi bi-star-fill text-warning"></i> <b>27</b>
+             (147 views)
+          </p>
+          <button class="btn btn-sm text-white me-2" style="background-color: #4b738f;">Budaya</button>
+          <button class="btn btn-sm" style="background-color: #e6e3e3;">Relaksasi</button>
+          <p class="text-muted mt-3 mb-0 d-flex justify-content-between align-items-center">
+            <span>Mulai Dari : <b class="text-dark">Rp 2.400.000</b></span>
+            <span><i class="bi bi-clock me-1"></i> 5 Hari 4 Malam</span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4 py-4">
+      <div class="card h-100 shadow-lg">
+        <img src="eifel.jpg" class="card-img-top" style="height: 230px;" alt="Prancis">
+        <div class="card-body">
+          <p class="text-muted small">
+            <i class="bi bi-geo-alt"></i>
+            Menara Eifell, Prancis
+          </p>
+          <h5 class="card-title fw-bold">Paris, Prancis</h5>
+          <p class="text-muted">
+            <i class="bi bi-star-fill text-warning"></i> <b>67</b>
+             (203 views)
+          </p>
+          <button class="btn btn-sm text-white me-2" style="background-color: #af87bf;">Romantis</button>
+          <button class="btn btn-sm" style="background-color: #f5e9fa;">Pemandangan Kota</button>
+          <p class="text-muted mt-3 mb-0 d-flex justify-content-between align-items-center">
+            <span>Mulai Dari : <b class="text-dark">Rp 3.300.000</b></span>
+            <span><i class="bi bi-clock me-1"></i> 3 Hari 2 Malam</span>
+          </p>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-3 mb-4 py-4">
+      <div class="card h-100 shadow-lg">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 230px;" alt="Jepang">
+        <div class="card-body">
+          <p class="text-muted small">
+            <i class="bi bi-geo-alt"></i>
+            Gunung Fuji, Jepang
+          </p>
+          <h5 class="card-title fw-bold">Fujiyoshida, Jepang</h5>
+          <p class="text-muted">
+            <i class="bi bi-star-fill text-warning"></i> <b>80</b>
+             (300 views)
+          </p>
+          <button class="btn btn-sm text-white me-2" style="background-color: #4f8f4a;">Alam</button>
+          <button class="btn btn-sm" style="background-color: #f8f0bb;">Mendaki</button>
+          <p class="text-muted mt-3 mb-0 d-flex justify-content-between align-items-center">
+            <span>Mulai Dari : <b class="text-dark">Rp 4.700.000</b></span>
+            <span><i class="bi bi-clock me-1"></i> 4 Hari 3 Malam</span>
+          </p>
+        </div>
+      </div>
+    </div>
+      <div class="col-md-3 mb-4 py-4">
+      <div class="card h-100 shadow-lg">
+        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 230px;" alt="Yunani">
+        <div class="card-body">
+          <p class="text-muted small">
+            <i class="bi bi-geo-alt"></i>
+            Santorini, Yunani
+          </p>
+          <h5 class="card-title fw-bold">Oia, Yunani</h5>
+          <p class="text-muted">
+            <i class="bi bi-star-fill text-warning"></i> <b>47</b>
+             (169 views)
+          </p>
+          <button class="btn btn-sm text-white me-2" style="background-color: #807552;">Pantai</button>
+          <button class="btn btn-sm" style="background-color: #faf3dd;">Matahari Terbenam</button>
+          <p class="text-muted mt-3 mb-0 d-flex justify-content-between align-items-center">
+            <span>Mulai Dari : <b class="text-dark">Rp 7.100.000</b></span>
+            <span><i class="bi bi-clock me-1"></i> 4 Hari 4 Malam</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-3 mb-4 py-4">
+      <div class="card h-100 shadow-lg">
+        <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=400&h=250&q=60" style="height: 230px;" class="card-img-top" alt="Peru">
+        <div class="card-body">
+          <p class="text-muted small">
+            <i class="bi bi-geo-alt"></i>
+            Machu Pichu, Peru
+          </p>
+          <h5 class="card-title fw-bold">Cusco, Peru</h5>
+          <p class="text-muted">
+            <i class="bi bi-star-fill text-warning"></i> <b>25</b>
+             (150 views)
+          </p>
+          <button class="btn btn-sm text-white me-2" style="background-color: #79679a;">Petualangan</button>
+          <button class="btn btn-sm" style="background-color: #d3e4f9;">Sejarah</button>
+          <p class="text-muted mt-3 mb-0 d-flex justify-content-between align-items-center">
+            <span>Mulai Dari : <b class="text-dark">Rp 8.700.000</b></span>
+            <span><i class="bi bi-clock me-1"></i> 5 Hari 5 Malam</span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4 py-4">
+      <div class="card h-100 shadow-lg">
+        <img src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 230px;" alt="Mesir">
+        <div class="card-body">
+          <p class="text-muted small">
+            <i class="bi bi-geo-alt"></i>
+            Piramida Giza, Mesir
+          </p>
+          <h5 class="card-title fw-bold">Kairo, Mesir</h5>
+          <p class="text-muted">
+            <i class="bi bi-star-fill text-warning"></i> <b>21</b>
+             (123 views)
+          </p>
+          <button class="btn btn-sm text-white me-2" style="background-color: #c1a678;">Peradaban Kuno</button>
+          <button class="btn btn-sm" style="background-color: #fdf2df;">Gurun</button>
+          <p class="text-muted mt-3 mb-0 d-flex justify-content-between align-items-center">
+            <span>Mulai Dari : <b class="text-dark">Rp 3.800.000</b></span>
+            <span><i class="bi bi-clock me-1"></i> 1 Hari Full Day</span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4 py-4">
+      <div class="card h-100 shadow-lg">
+        <img src="https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 230px;" alt="Amerika Serikat">
+        <div class="card-body">
+          <p class="text-muted small">
+            <i class="bi bi-geo-alt"></i>
+            Grand Canyon, Amerika Serikat
+          </p>
+          <h5 class="card-title fw-bold">Arizona, Amerika Serikat</h5>
+          <p class="text-muted">
+            <i class="bi bi-star-fill text-warning"></i> <b>30</b>
+             (189 views)
+          </p>
+          <button class="btn btn-sm text-white me-2" style="background-color: #c28258;">Keajaiban Alam</button>
+          <button class="btn btn-sm" style="background-color: #f9eecf;">Fotografi</button>
+          <p class="text-muted mt-3 mb-0 d-flex justify-content-between align-items-center">
+            <span>Mulai Dari : <b class="text-dark">Rp 9.800.000</b></span>
+            <span><i class="bi bi-clock me-1"></i> 1 Hari Full Day</span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4 py-4">
+      <div class="card h-100 shadow-lg">
+        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=800&q=80" class="card-img-top" style="height: 230px;" alt="Italia">
+        <div class="card-body">
+          <p class="text-muted small">
+            <i class="bi bi-geo-alt"></i>
+            Colosseum, Italia
+          </p>
+          <h5 class="card-title fw-bold">Roma, Italia</h5>
+          <p class="text-muted">
+            <i class="bi bi-star-fill text-warning"></i> <b>40</b>
+             (200 views)
+          </p>
+          <button class="btn btn-sm text-white me-2" style="background-color: #4c76b8;">Arsitektur</button>
+          <button class="btn btn-sm" style="background-color: #d9c6fb;">Kekaisaran Romawi</button>
+          <p class="text-muted mt-3 mb-0 d-flex justify-content-between align-items-center">
+            <span>Mulai Dari : <b class="text-dark">Rp 6.700.000</b></span>
+            <span><i class="bi bi-clock me-1"></i> 2 Hari 1 Malam</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5 bg-light" id="diskon">
+  <div class="container">
+    <div class="rounded-4 overflow-hidden position-relative shadow-sm py-5 gambar-diskon">
+      <div class="container h-100 d-flex align-items-center p-4 p-md-5">
+        <div class="bg-dark text-white p-4 p-md-5 rounded-4 col-12 col-md-7 col-lg-5 shadow-lg w-45" style="backdrop-filter: blur(5px);">
+          <h2 class="fw-bold mb-3">Berlangganan dan Dapatkan Diskon 20%</h2>
+          <p class="mb-4 text-light-50">
+            Bergabunglah dengan buletin kami dan temukan destinasi baru untuk menginspirasi jiwa petualang Anda. 
+            Dapatkan diskon 20% di toko online kami. Setiap minggu Anda akan menerima saran ahli, tips, penawaran eksklusif, dan banyak lagi.
+          </p>
+          <form class="d-flex flex-column flex-sm-row gap-2">
+            <input type="email" class="form-control form-control-lg rounded-pill border-0 px-4" placeholder="Alamat email Anda" required>
+            <button type="submit" class="btn btn-teal rounded-pill px-4 fw-bold text-white" style="background-color: #00a884;">
+              Daftar
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="row g-0">
+    <div class="col-6 col-md-2">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop" class="img-grid" alt="Gambar 1">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1000&auto=format&fit=crop" class="img-grid" alt="Gambar 2">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?q=80&w=1000&auto=format&fit=crop" class="img-grid" alt="Gambar 3">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?q=80&w=1000&auto=format&fit=crop" class="img-grid" alt="Gambar 4">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1000&auto=format&fit=crop" class="img-grid" alt="Gambar 5">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=500&q=80" class="img-grid" alt="Gambar 6">
+            </div>
+  </div>
+</section>
+<section class="py-5" id="inspirasi">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h3 class="fw-bold m-0">Inspirasi, Panduan, Cerita</h3>
+      <div class="d-flex gap-2">
+        <div class="swiper-button-prev-custom custom-nav">
+          <i class="bi bi-chevron-left"></i>
+        </div>
+        <div class="swiper-button-next-custom custom-nav">
+          <i class="bi bi-chevron-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+         <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1000&auto=format&fit=crop" style="height: 230px;" class="card-img-top" alt="Bali">
+            <div class="card-body">
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Bisnis</button>
+              <p class="py-2">
+                <b>Fashion Outfit</b> <br>
+                <span class="text-muted">6 Sep 2016</span> <br>
+                <span class="fs-15">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+         <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop" class="card-img-top"  style="height: 230px;"alt="Bali">
+            <div class="card-body">
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Bisnis</button>
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Olahraga</button>
+              <p class="py-2">
+                <b>Keuntungan Besar Anda</b> <br>
+                <span class="text-muted">6 Sep 2016</span> <br>
+                <span class="fs-15">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+         <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1000&auto=format&fit=crop" style="height: 230px;" class="card-img-top" alt="Bali">
+            <div class="card-body">
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Relaksasi</button>
+              <p class="py-2">
+                <b>Keluarga Bahagia</b> <br>
+                <span class="text-muted">6 Sep 2016</span> <br>
+                <span class="fs-15">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+         <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000&auto=format&fit=crop" style="height: 230px;" class="card-img-top" alt="Bali">
+            <div class="card-body">
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Travel</button>
+              <p class="py-2">
+                <b>Nikmati Harimu</b> <br>
+                <span class="text-muted">6 Sep 2016</span> <br>
+                <span class="fs-15">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+         <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1000&auto=format&fit=crop" style="height: 230px;" class="card-img-top" alt="Bali">
+            <div class="card-body">
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Olahraga</button>
+              <p class="py-2">
+                <b>Hilangkan Stres</b> <br>
+                <span class="text-muted">6 Sep 2016</span> <br>
+                <span class="fs-15">
+                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+         <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop" style="height: 230px" class="card-img-top" alt="Bali">
+            <div class="card-body">
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Bersantai</button>
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Keindahan</button>
+              <p class="py-2">
+                <b>Pantai Eksotik</b> <br>
+                <span class="text-muted">6 Sep 2016</span> <br>
+                <span class="fs-15">
+                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+         <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1000&auto=format&fit=crop" style="height: 230px;" class="card-img-top" alt="Bali">
+            <div class="card-body">
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Bisnis</button>
+              <p class="py-2">
+                <b>Fila dan Penginapan</b> <br>
+                <span class="text-muted">6 Sep 2016</span> <br>
+                <span class="fs-15">
+                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+         <div class="card h-100 shadow-sm">
+            <img src="pura.jpg" style="height: 230px;" class="card-img-top" alt="Bali">
+            <div class="card-body">
+              <button class="btn text-dark btn-sm" style="background-color: #ecedec;">Sejarah</button>
+              <p class="py-2">
+                <b>Bangunan Bersejarah</b> <br>
+                <span class="text-muted">6 Sep 2016</span> <br>
+                <span class="fs-15">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="#javascript:void(0)" class="btn btn-outline-primary fw-bold rounded-pill px-4 button-destinasi">Lihat Semua Inspirasi</a>
+    </div>
+  </div>
+</section>
+<footer class="py-5 text-light" style="background-color: #1a1a1a;" id="kontak">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-4">Kontak Kami</h5>
+        <div class="text-secondary small">
+          <p><i class="bi bi-geo-alt-fill me-2"></i> Jakarta Pusat</p>
+          <p><i class="bi bi-telephone-fill me-2"></i> 0834 4523 2345</p>
+          <p><i class="bi bi-envelope-fill me-2"></i> travella@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-4">Destinasi Top</h5>
+        <ul class="list-unstyled text-secondary small">
+          <li class="mb-2">Bali</li>
+          <li class="mb-2">Paris</li>
+          <li class="mb-2">Bern</li>
+          <li class="mb-2">Los Angeles</li>
+          <li class="mb-2">Tokyo</li>
+          <li class="mb-2">Berlin</li>
+          <li class="mb-2">Canberra</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-4">Informasi</h5>
+        <ul class="list-unstyled text-secondary small">
+          <li class="mb-2">Bantuan</li>
+          <li class="mb-2">FAQS</li>
+          <li class="mb-2">Tentang Kami</li>
+          <li class="mb-2">Hubungi Kami</li>
+          <li class="mb-2">Kantor Pusat</li>
+          <li class="mb-2">Hak Cipta</li>
+          <li class="mb-2">Site Map</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5 class="fw-bold mb-4">Ikuti Kami</h5>
+        <div class="d-flex gap-2 mb-4">
+          <a href="#" class="btn-social bs-facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="btn-social bs-twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="btn-social bs-instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="btn-social bs-youtube"><i class="bi bi-youtube"></i></a>
+        </div>
+        
+        <h5 class="fw-bold mb-3 small text-uppercase">Payment Channels</h5>
+        <div class="d-flex flex-wrap gap-3">
+          <img src="https://img.icons8.com/color/48/visa.png" width="40" alt="Visa">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" width="35" alt="mastercard">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" width="45" alt="paypal"> <br>
+          
+          <div class="d-flex flex-wrap gap-3">
+          <img src="https://img.icons8.com/color/48/amex.png" width="40" alt="Amex">
+          <img src="https://img.icons8.com/color/48/apple-pay.png" width="40" alt="Apple Pay">
+          <img src="https://img.icons8.com/color/48/google-pay.png" width="40" alt="Google Pay">
+        </div>
+        </div>
+      </div>
+
+    </div> 
+
+    <hr class="mt-5 mb-4" style="border-color: rgba(255,255,255,0.1);">
+
+    <div class="row align-items-center text-secondary small">
+        <p class="text-center mb-0">
+          Copyright &copy; 2026 | All Right Reserved
+        </p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+</body>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+   
+   <script>
+     const navbar = document.querySelector('.navigasi');
+
+     window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add('scrolled');
+          navbar.classList.remove('mx-auto', 'px-4');
+        } else {
+          navbar.classList.remove('scrolled');
+          navbar.classList.add('mx-auto', 'px-4');
+        }
+});
+
+      document.addEventListener('DOMContentLoaded', () => {
+        const elements = document.querySelectorAll('.reveal');
+        
+        setTimeout(() => {
+          elements.forEach((el) => {
+            el.classList.add('aktif');
+          });
+        }, 50); 
+      });
+      
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        navigation: {
+          nextEl: ".swiper-button-next-custom",
+          prevEl: ".swiper-button-prev-custom",
+        },
+        breakpoints: {
+          576: { slidesPerView: 2 },
+          992: { slidesPerView: 4 }
+        }
+      });
+
+
+
+
+
+
+   </script>
+</body>
+</html>
